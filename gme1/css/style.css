@@ -1,0 +1,12 @@
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+}
+
+#game{
+    margin:auto;
+    width:800px;
+}
